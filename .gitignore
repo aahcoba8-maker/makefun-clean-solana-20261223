@@ -1,0 +1,4 @@
+kit/
+__pycache__/
+*.pyc
+competition.yaml
